@@ -1,0 +1,333 @@
+.trending-section {
+  padding: 50px 4%;
+  font-family: "Poppins", sans-serif;
+  background:white;
+}
+.trending-section h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: left;
+}
+.product-row {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  height: 400px;
+  gap: 20px;
+}
+.product-card {
+  height: 400px;
+  background: white;
+  border: 1px solid lightgrey;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.image-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.image-box .tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background:blue;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+
+}
+.stars i {
+  color: skyblue;
+  font-size: 10px;
+  margin: 0;
+}
+.product-card .category {
+  font-size: 12px;
+  color:gray;
+  margin: 10px 15px;
+}
+.product-card h3 {
+  font-size: 14px;
+  margin: 5px 15px;
+  color: black;
+}
+.product-card .size {
+  font-size: 13px;
+  color: grey;
+  margin:  15px 8px;
+}
+
+.price {
+  display: flex;
+  gap: 8px;
+  margin: 0 15px 10px;
+  align-items: center;
+}
+
+.price .new {
+  color:lightblue;
+  font-weight: 600;
+}
+
+.price .old {
+  color: grey;
+  text-decoration: line-through;
+  font-size: 13px;
+}
+button {
+  width: calc(100% - 30px);
+  margin: auto 15px 15px;
+  padding: 10px;
+  border: none;
+  background-color: rgb(21, 18, 245);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover {
+  background-color: rgb(142, 142, 230);
+}
+.perfect-home{
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;;
+  gap: 40px;
+
+}
+.img{
+  width: 50%;
+  height: 400px;
+  background-image: url(house1.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border: 10px;
+  padding-top: 18px;
+}
+.text-side {
+  flex: 1;
+  width:45%;
+  height: 400px;
+  margin-top: 30px;
+}
+.text-side .sub-heading {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color:grey;
+  margin-bottom: 8px;
+}
+
+.text-side .main-heading {
+  font-size: 40px;
+  font-weight: 700;
+  color: black;
+  margin: 0 0 20px ;
+}
+
+.text-side .main-heading .blue-heading {
+  color: skyblue;
+}
+.text-side p {
+  font-size: 16px;
+  color:grey;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.text-side button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.text-side button:hover {
+  background-color: #1a1919;
+}
+.peaceful-home-section {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  height: 400px;
+  margin-top: 20px;;
+  gap: 40px;
+}
+.peaceful-home-section .text-side {
+  flex: 1;
+width: 45%;
+height: 400px;
+margin-top: 50px;
+}
+.peaceful-home-section .text-side .sub-heading {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color:grey;
+  margin-bottom: 8px;
+}
+.peaceful-home-section .text-side .main-heading {
+  font-size: 40px;
+  font-weight: 700;
+  color: black;
+  margin: 0 0 20px 0;
+}
+.peaceful-home-section .text-side .blue-heading {
+  color:skyblue;
+}
+.peaceful-home-section .text-side p {
+  font-size: 16px;
+  color:rgb(22, 20, 20);
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+.peaceful-home-section .text-side button {
+  background-color:rgb(24, 2, 2);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  width: fit-content;
+}
+.peaceful-home-section .text-side button:hover {
+  background-color: #333;
+}
+.img2{
+  width: 50%;
+  height: 400px;
+  background-image: url(house2.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border: 10px;
+  padding-bottom: 18px;
+}
+.oasis-section {
+  background: #66c1f0;
+  color: #fff;
+  padding: 60px 6%;
+  font-family: 'Poppins', system-ui, sans-serif;
+  text-align: center;
+  margin-top: 18px;
+}
+
+.oasis-label {
+  color: #111;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.oasis-head {
+  color: #111;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.oasis-sub {
+  display: block;
+  color: #eaf7ff;
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.oasis-desc {
+  color: rgba(255,255,255,0.95);
+  max-width: 600px;
+  margin: 18px auto 40px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.oasis-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.feature {
+  background: rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.icon {
+  background: rgba(255,255,255,0.15);
+  border-radius: 8px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.feature-title {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.feature-copy {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.feature-cta {
+  background: #fff;
+  color: #007bff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feature-cta:hover {
+  background: #f0f0f0;
+}
+
+.oasis-all {
+  background: #0b1720;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  width: 25%;
+}
+.oasis-all:hover {
+  background: #1a2533;
+}
